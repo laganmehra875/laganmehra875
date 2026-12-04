@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anime Arena | Snake · Water · Gun</title>
+  <title>Anime Arena | Stone · Paper · Scissors</title>
   <style>
     :root {
       --bg: #070b14;
@@ -328,104 +328,105 @@
       <a class="back-link" href="https://github.com/laganmehra875/laganmehra875">← Back to GitHub Profile</a>
     </div>
 
-    <h1>SNAKE · WATER · GUN</h1>
+    <h1>STONE · PAPER · SCISSORS</h1>
     <p class="subtitle">One clash only. Choose your technique — the Machine will strike back instantly.</p>
 
     <div class="rules">
-      <span class="rule-pill">🐍 Snake drinks 🌊 Water</span>
-      <span class="rule-pill">🌊 Water short-circuits 🔫 Gun</span>
-      <span class="rule-pill">🔫 Gun shoots 🐍 Snake</span>
+      <span class="rule-pill">🪨 Stone crushes ✂️ Scissors</span>
+      <span class="rule-pill">📜 Paper seals 🪨 Stone</span>
+      <span class="rule-pill">✂️ Scissors cut 📜 Paper</span>
     </div>
 
     <div class="choices" id="choices">
-      <button class="move-btn" data-move="snake" type="button">
-        <span class="move-icon">🐍</span>
-        <span class="move-name">SNAKE</span>
-        <span class="move-kanji">大蛇 · OROCHI FANG</span>
+      <button class="move-btn" data-move="stone" type="button">
+        <span class="move-icon">🪨</span>
+        <span class="move-name">STONE</span>
+        <span class="move-kanji">岩遁 · TITAN BOULDER</span>
       </button>
-      <button class="move-btn" data-move="water" type="button">
-        <span class="move-icon">🌊</span>
-        <span class="move-name">WATER</span>
-        <span class="move-kanji">水遁 · SUITON WAVE</span>
+      <button class="move-btn" data-move="paper" type="button">
+        <span class="move-icon">📜</span>
+        <span class="move-name">PAPER</span>
+        <span class="move-kanji">紙術 · SEALING SCROLL</span>
       </button>
-      <button class="move-btn" data-move="gun" type="button">
-        <span class="move-icon">🔫</span>
-        <span class="move-name">GUN</span>
-        <span class="move-kanji">電磁砲 · RAILGUN</span>
+      <button class="move-btn" data-move="scissors" type="button">
+        <span class="move-icon">✂️</span>
+        <span class="move-name">SCISSORS</span>
+        <span class="move-kanji">双刃 · CYBER BLADES</span>
       </button>
     </div>
 
     <section class="stage" id="stage" aria-live="polite">
-      <p class="lore">🤖 <strong>THE MACHINE IS WAITING...</strong><br>Select <strong>Snake</strong>, <strong>Water</strong>, or <strong>Gun</strong> above to execute your single duel.</p>
+      <p class="lore">🤖 <strong>THE MACHINE IS WAITING...</strong><br>Select <strong>Stone</strong>, <strong>Paper</strong>, or <strong>Scissors</strong> above to execute your single duel.</p>
     </section>
   </main>
 
   <script>
     (function () {
-      const moves = ["snake", "water", "gun"];
+      const moves = ["stone", "paper", "scissors"];
       const labels = {
-        snake: "🐍 Snake",
-        water: "🌊 Water",
-        gun: "🔫 Gun"
+        stone: "🪨 Stone",
+        paper: "📜 Paper",
+        scissors: "✂️ Scissors"
       };
 
       const elementVisuals = {
-        water: `
-          <svg viewBox="0 0 240 160" class="float-anim" role="img" aria-label="Anime Water Wave">
+        stone: `
+          <svg viewBox="0 0 240 160" class="float-anim" role="img" aria-label="Anime Titan Stone">
             <defs>
-              <linearGradient id="waterGrad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#00f2ff"/>
-                <stop offset="100%" stop-color="#2563eb"/>
+              <linearGradient id="stoneGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#94a3b8"/>
+                <stop offset="100%" stop-color="#334155"/>
               </linearGradient>
             </defs>
-            <path d="M15 112 C45 55, 85 45, 118 85 C140 112, 165 40, 215 62 C190 95, 185 125, 225 130 L15 130 Z" fill="url(#waterGrad)" opacity="0.9"/>
-            <path d="M25 96 C60 64, 90 66, 115 92 C142 120, 170 62, 208 75" fill="none" stroke="#b9f6ff" stroke-width="5" stroke-linecap="round"/>
-            <circle cx="72" cy="48" r="6" fill="#70f5ff"/>
-            <circle cx="155" cy="36" r="8" fill="#00f2ff"/>
-            <circle cx="188" cy="48" r="4" fill="#b9f6ff"/>
+            <polygon points="62,130 34,88 58,42 118,24 182,48 202,98 164,132" fill="url(#stoneGrad)" stroke="#00f2ff" stroke-width="3"/>
+            <polyline points="82,48 112,78 96,118" fill="none" stroke="#00f2ff" stroke-width="3" stroke-linecap="round"/>
+            <polyline points="146,38 134,76 168,94" fill="none" stroke="#bf91f3" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="52" cy="34" r="4" fill="#00f2ff"/>
+            <circle cx="196" cy="40" r="5" fill="#bf91f3"/>
           </svg>
         `,
-        gun: `
-          <svg viewBox="0 0 240 160" class="float-anim" role="img" aria-label="Anime Cyber Railgun">
+        paper: `
+          <svg viewBox="0 0 240 160" class="float-anim" role="img" aria-label="Anime Sealing Scroll Paper">
             <defs>
-              <linearGradient id="gunGrad" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#334155"/>
+              <linearGradient id="paperGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f8fafc"/>
+                <stop offset="100%" stop-color="#cbd5e1"/>
+              </linearGradient>
+            </defs>
+            <rect x="64" y="26" width="112" height="108" rx="8" fill="url(#paperGrad)" stroke="#bf91f3" stroke-width="3"/>
+            <rect x="52" y="20" width="136" height="14" rx="7" fill="#334155" stroke="#00f2ff" stroke-width="2"/>
+            <rect x="52" y="126" width="136" height="14" rx="7" fill="#334155" stroke="#00f2ff" stroke-width="2"/>
+            <circle cx="120" cy="80" r="22" fill="none" stroke="#ff2e63" stroke-width="3"/>
+            <path d="M108 80 L120 64 L132 80 L120 96 Z" fill="#ff2e63" opacity="0.85"/>
+          </svg>
+        `,
+        scissors: `
+          <svg viewBox="0 0 240 160" class="float-anim" role="img" aria-label="Anime Cyber Blades Scissors">
+            <defs>
+              <linearGradient id="bladeGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#00f2ff"/>
                 <stop offset="100%" stop-color="#bf91f3"/>
               </linearGradient>
             </defs>
-            <polygon points="178,62 232,54 202,68 235,76 178,76" fill="#00f2ff"/>
-            <rect x="40" y="54" width="136" height="28" rx="6" fill="url(#gunGrad)" stroke="#00f2ff" stroke-width="2"/>
-            <rect x="75" y="46" width="62" height="10" rx="3" fill="#70a5fd"/>
-            <path d="M52 82 L84 82 L72 124 L42 124 Z" fill="#1e293b" stroke="#bf91f3" stroke-width="2"/>
-            <circle cx="158" cy="68" r="5" fill="#ff2e63"/>
-          </svg>
-        `,
-        snake: `
-          <svg viewBox="0 0 240 160" class="float-anim" role="img" aria-label="Anime Orochi Snake">
-            <defs>
-              <linearGradient id="snakeGrad" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#00ffaa"/>
-                <stop offset="100%" stop-color="#34a89d"/>
-              </linearGradient>
-            </defs>
-            <path d="M35 125 C50 85, 95 128, 118 92 C138 60, 108 38, 148 38 C176 38, 195 58, 182 76 C172 90, 148 82, 140 72" fill="none" stroke="url(#snakeGrad)" stroke-width="18" stroke-linecap="round"/>
-            <ellipse cx="174" cy="52" rx="22" ry="15" fill="#00ffaa"/>
-            <circle cx="181" cy="48" r="3.5" fill="#070b14"/>
-            <path d="M195 54 L216 48 M195 54 L216 60" stroke="#ff2e63" stroke-width="3" stroke-linecap="round"/>
+            <polygon points="82,80 198,32 178,64 102,92" fill="url(#bladeGrad)"/>
+            <polygon points="82,80 198,128 178,96 102,68" fill="url(#bladeGrad)"/>
+            <circle cx="72" cy="54" r="18" fill="none" stroke="#ff2e63" stroke-width="6"/>
+            <circle cx="72" cy="106" r="18" fill="none" stroke="#00f2ff" stroke-width="6"/>
+            <circle cx="102" cy="80" r="5" fill="#ffffff"/>
           </svg>
         `
       };
 
       const winStories = {
-        "snake-water": "Your Orochi Snake drinks the Machine's Suiton Water dry!",
-        "water-gun": "Your Suiton Wave floods and short-circuits the Machine's Railgun!",
-        "gun-snake": "Your Mecha Railgun blasts the Machine's Serpent mid-strike!"
+        "stone-scissors": "Your Titan Stone shatters the Machine's Cyber Blades!",
+        "paper-stone": "Your Sealing Scroll wraps and seals the Machine's Boulder!",
+        "scissors-paper": "Your Dual Blades slice cleanly through the Machine's Scroll!"
       };
 
       const loseStories = {
-        water: "WATER APPEARS! The Machine's Suiton Wave floods and short-circuits your Gun.",
-        gun: "GUN APPEARS! The Machine's Mecha Railgun pierces your Snake.",
-        snake: "SNAKE APPEARS! The Machine's Orochi Serpent drinks your Water."
+        stone: "STONE APPEARS! The Machine's Titan Boulder crushes your Scissors.",
+        paper: "PAPER APPEARS! The Machine's Sealing Scroll wraps and locks your Stone.",
+        scissors: "SCISSORS APPEAR! The Machine's Cyber Blades slice through your Paper."
       };
 
       let played = false;
@@ -435,9 +436,9 @@
       function judge(player, machine) {
         if (player === machine) return "draw";
         if (
-          (player === "snake" && machine === "water") ||
-          (player === "water" && machine === "gun") ||
-          (player === "gun" && machine === "snake")
+          (player === "stone" && machine === "scissors") ||
+          (player === "paper" && machine === "stone") ||
+          (player === "scissors" && machine === "paper")
         ) {
           return "win";
         }

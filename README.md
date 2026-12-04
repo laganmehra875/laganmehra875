@@ -53,7 +53,7 @@
   <a href="#-about-me"><kbd>🚀 About Me</kbd></a> ·
   <a href="#-core-skills"><kbd>🧠 Core Skills</kbd></a> ·
   <a href="#-projects"><kbd>💼 Projects</kbd></a> ·
-  <a href="#snake-water-gun"><kbd>⚔️ Anime Game</kbd></a> ·
+  <a href="#stone-paper-scissors"><kbd>⚔️ Anime Game</kbd></a> ·
   <a href="#github-stats"><kbd>📊 GitHub Stats</kbd></a> ·
   <a href="#featured-projects"><kbd>🚀 Featured Projects</kbd></a> ·
   <a href="#-get-in-touch"><kbd>📫 Contact</kbd></a>
@@ -180,17 +180,17 @@ flowchart LR
   <img src="assets/gradient-line.png" width="100%" height="6px" />
 </p>
 
-<!-- ================= ANIME SNAKE WATER GUN GAME ================= -->
+<!-- ================= ANIME STONE PAPER SCISSORS GAME ================= -->
 
-<a id="snake-water-gun"></a>
+<a id="stone-paper-scissors"></a>
 
 <details open>
-  <summary><h2>⚔️ Anime Battle Arena: Snake · Water · Gun (1v1 vs. The Machine)</h2></summary>
+  <summary><h2>⚔️ Anime Battle Arena: Stone · Paper · Scissors (1v1 vs. The Machine)</h2></summary>
 
 ```text
 ╔══════════════════════════════════════════════════════════════════════════════╗
-║  ⛩️ SHINOBI CYBER ARENA // SNAKE · WATER · GUN         1 MATCH VS. MACHINE   ║
-║  🐍 Orochi Snake  ▶ drinks ▶  🌊 Suiton Water  ▶ rusts ▶  🔫 Mecha Railgun   ║
+║  ⛩️ SHINOBI CYBER ARENA // STONE · PAPER · SCISSORS    1 MATCH VS. MACHINE   ║
+║  🪨 Titan Stone  ▶ crushes ▶  ✂️ Cyber Scissors  ▶ cuts ▶  📜 Sealing Paper  ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 ```
 
@@ -199,58 +199,59 @@ flowchart LR
 </p>
 
 > [!TIP]
-> **Quick In-README Duel (One Match Only):** The Machine has sealed one hidden move below. Pick **once** (`🐍 Snake`, `🌊 Water`, or `🔫 Gun`)—or launch the **Live Animated Arena** above for a randomized Machine clash!
+> **Quick In-README Duel (One Match Only):** The Machine has sealed one hidden move below. Pick **once** (`🪨 Stone`, `📜 Paper`, or `✂️ Scissors`)—or launch the **Live Animated Arena** above for a randomized Machine clash!
 
 <details>
   <summary><strong>📜 Click to View: Elemental Jutsu Rules</strong></summary>
 
 ```mermaid
 flowchart LR
-  S["🐍 Orochi Snake"] -- "drinks & beats" --> W["🌊 Suiton Water"]
-  W -- "floods & short-circuits" --> G["🔫 Mecha Railgun"]
-  G -- "pierces & beats" --> S
+  R["🪨 Titan Stone"] -- "crushes & beats" --> X["✂️ Cyber Scissors"]
+  X -- "slices & beats" --> P["📜 Sealing Paper"]
+  P -- "seals & beats" --> R
 ```
 
 </details>
 
 <details>
-  <summary><kbd>🐍 Choose Snake (大蛇 · Orochi Fang)</kbd></summary>
+  <summary><kbd>✂️ Choose Scissors (双刃 · Cyber Blades)</kbd></summary>
 
 ```text
-  ⚔️ YOU: 🐍 SNAKE   vs   🤖 MACHINE: 🌊 WATER
+  ⚔️ YOU: ✂️ SCISSORS   vs   🤖 MACHINE: 📜 PAPER
   ╔══════════════════════════════════════════════╗
   ║                  You win.                    ║
   ╚══════════════════════════════════════════════╝
-  ✨ Orochi Fang drinks the Machine's Suiton Wave dry!
+  ✨ Your Cyber Blades slice cleanly through the Machine's Scroll!
 ```
 
 </details>
 
 <details>
-  <summary><kbd>🌊 Choose Water (水遁 · Suiton Wave)</kbd></summary>
+  <summary><kbd>📜 Choose Paper (紙術 · Sealing Scroll)</kbd></summary>
 
 ```text
-  ⚔️ YOU: 🌊 WATER   vs   🤖 MACHINE: 🌊 WATER
+  ⚔️ YOU: 📜 PAPER   vs   🤖 MACHINE: 📜 PAPER
   ╔══════════════════════════════════════════════╗
   ║             CLASH DRAW — TIE!                ║
   ╚══════════════════════════════════════════════╝
-  🌊 Twin tsunami waves collide and cancel out!
+  📜 Twin Sealing Scrolls collide and cancel out!
 ```
 
 </details>
 
 <details>
-  <summary><kbd>🔫 Choose Gun (電磁砲 · Mecha Railgun)</kbd></summary>
+  <summary><kbd>🪨 Choose Stone (岩遁 · Titan Boulder)</kbd></summary>
 
 ```text
-  ⚔️ YOU: 🔫 GUN   vs   🤖 MACHINE: 🌊 WATER
+  ⚔️ YOU: 🪨 STONE   vs   🤖 MACHINE: 📜 PAPER
   ╔══════════════════════════════════════════════╗
-  ║       🤖 MACHINE WINS — 🌊 WATER!            ║
+  ║       🤖 MACHINE WINS — 📜 PAPER!            ║
   ╚══════════════════════════════════════════════╝
-           .·´¯`·.   🌊 SUITON WAVE 🌊   .·´¯`·.
-        ~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~
-      ≈~≈~≈~≈~≈~≈~≈~  🌊🌊🌊🌊🌊  ~≈~≈~≈~≈~≈~≈~≈~≈~≈
-        ~≈~≈~  Water floods & short-circuits Gun!  ~≈~
+         ╔═══════════════════════════════╗
+         ║  📜  SEALING SCROLL DEPLOYED  ║
+         ║   ░░░░░░░  封印術  ░░░░░░░    ║
+         ╚═══════════════════════════════╝
+      Paper wraps & seals your Titan Boulder!
 ```
 
 </details>
