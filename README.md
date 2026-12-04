@@ -195,7 +195,7 @@ flowchart LR
 ```
 
 <p align="center">
-  <a href="https://laganmehra875.github.io/laganmehra875/anime-duel.html" target="_blank"><kbd>⚡ PLAY LIVE 1v1 DUEL VS. RANDOM MACHINE (ANIMATED ANIME ARENA) →</kbd></a>
+  <a href="https://laganmehra875.github.io/laganmehra875/anime-duel.html?v=2" target="_blank"><kbd>⚡ PLAY LIVE 1v1 DUEL VS. RANDOM MACHINE (ANIMATED ANIME ARENA) →</kbd></a>
 </p>
 
 > [!TIP]
