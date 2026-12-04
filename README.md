@@ -396,19 +396,33 @@
 </p>
 
 
+<!-- ================= GitHub Stats ================= -->
+
 
 <details open>
-  <summary><h2>📊 GitHub Stats</h2></summary>
+  <summary><h2>📊 GitHub Stats (Lifetime)</h2></summary>
 
-  <br>
+  <br/>
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=laganmehra875&show_icons=true&theme=tokyonight" height="160" alt="GitHub Stats"/>
-    <img src="https://github-readme-streak-stats-eight.vercel.app/?user=laganmehra875&theme=tokyonight" height="160" alt="GitHub Streak"/>
+    <img
+      src="https://awesome-github-stats.azurewebsites.net/user-stats/laganmehra875?theme=tokyonight"
+      height="180"
+      alt="Lifetime GitHub Stats"
+    />
+    <img
+      src="https://streak-stats.demolab.com/?user=laganmehra875&theme=tokyonight&hide_border=true"
+      height="180"
+      alt="GitHub Streak"
+    />
   </p>
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=laganmehra875&layout=compact&theme=tokyonight" height="160" alt="Top Languages"/>
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs?username=laganmehra875&layout=compact&theme=tokyonight"
+      height="180"
+      alt="Top Languages"
+    />
   </p>
 
 </details>
