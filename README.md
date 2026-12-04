@@ -404,26 +404,106 @@
 
   <br/>
 
+  <!-- Interactive Quick-Navigation Badges -->
   <p align="center">
-    <img
-      src="https://awesome-github-stats.azurewebsites.net/user-stats/laganmehra875?theme=tokyonight"
-      height="180"
-      alt="Lifetime GitHub Stats"
-    />
-    <img
-      src="https://streak-stats.demolab.com/?user=laganmehra875&theme=tokyonight&hide_border=true"
-      height="180"
-      alt="GitHub Streak"
-    />
+    <a href="https://github.com/laganmehra875" target="_blank">
+      <img src="https://img.shields.io/badge/Overview-1a1b27?style=for-the-badge&logo=github&logoColor=70a5fd" alt="Profile Overview" />
+    </a>
+    <a href="https://github.com/laganmehra875?tab=repositories" target="_blank">
+      <img src="https://img.shields.io/badge/Repositories-1a1b27?style=for-the-badge&logo=git&logoColor=38bdae" alt="Repositories" />
+    </a>
+    <a href="https://github.com/laganmehra875?tab=stars" target="_blank">
+      <img src="https://img.shields.io/badge/Stars-1a1b27?style=for-the-badge&logo=apachespark&logoColor=bf91f3" alt="Stars" />
+    </a>
+    <a href="https://github.com/laganmehra875?tab=followers" target="_blank">
+      <img src="https://img.shields.io/badge/Followers-1a1b27?style=for-the-badge&logo=githubsponsors&logoColor=70a5fd" alt="Followers" />
+    </a>
   </p>
 
+  <!-- Row 1: Lifetime Profile Stats + Animated Streak Stats -->
   <p align="center">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs?username=laganmehra875&layout=compact&theme=tokyonight"
-      height="180"
-      alt="Top Languages"
-    />
+    <a href="https://github.com/laganmehra875?tab=repositories" target="_blank">
+      <img
+        src="https://gh-readme-profile.vercel.app/api?username=laganmehra875&theme=tokyonight&hide_border=true"
+        height="185"
+        alt="Lifetime GitHub Stats"
+      />
+    </a>
+    <a href="https://github.com/laganmehra875" target="_blank">
+      <img
+        src="https://streak-stats.demolab.com/?user=laganmehra875&theme=tokyonight&hide_border=true"
+        height="185"
+        alt="GitHub Streak"
+      />
+    </a>
   </p>
+
+  <!-- Row 2: Top Languages Donut + Coding Hours (IST) -->
+  <p align="center">
+    <a href="https://github.com/laganmehra875?tab=repositories" target="_blank">
+      <img
+        src="https://gh-readme-stats.vercel.app/api/top-langs/?username=laganmehra875&layout=donut&langs_count=6&hide=procfile&theme=tokyonight&hide_border=true"
+        height="185"
+        alt="Top Languages"
+      />
+    </a>
+    <a href="https://github.com/laganmehra875" target="_blank">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=laganmehra875&theme=tokyonight&utcOffset=5.5"
+        height="185"
+        alt="Productive Time (IST)"
+      />
+    </a>
+  </p>
+
+  <!-- Interactive Expandable Section 1: Contribution Timeline & Language Breakdown -->
+  <details>
+    <summary><strong>📈 Click to Explore: Contribution Timeline &amp; Language Deep-Dive</strong></summary>
+
+    <br/>
+
+    <p align="center">
+      <a href="https://github.com/laganmehra875" target="_blank">
+        <img
+          src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=laganmehra875&theme=tokyonight"
+          alt="Contribution Timeline"
+        />
+      </a>
+    </p>
+
+    <p align="center">
+      <a href="https://github.com/laganmehra875?tab=repositories" target="_blank">
+        <img
+          src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=laganmehra875&theme=tokyonight"
+          height="185"
+          alt="Top Languages by Repo"
+        />
+      </a>
+      <a href="https://github.com/laganmehra875?tab=repositories" target="_blank">
+        <img
+          src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=laganmehra875&theme=tokyonight"
+          height="185"
+          alt="Top Languages by Commit"
+        />
+      </a>
+    </p>
+  </details>
+
+  <!-- Interactive Expandable Section 2: Annual Contribution Heatmap -->
+  <details>
+    <summary><strong>🟩 Click to View: Annual Contribution Heatmap</strong></summary>
+
+    <br/>
+
+    <p align="center">
+      <a href="https://github.com/laganmehra875" target="_blank">
+        <img
+          src="https://ghchart.rshah.org/34a89d/laganmehra875"
+          alt="Lalit Mehra's GitHub Contribution Chart"
+        />
+      </a>
+    </p>
+  </details>
 
 </details>
 
