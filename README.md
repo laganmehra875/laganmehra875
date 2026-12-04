@@ -185,20 +185,24 @@ flowchart LR
 <a id="snake-water-gun"></a>
 
 <details open>
-  <summary><h2>⚔️ Anime Battle Arena: Snake · Water · Gun</h2></summary>
+  <summary><h2>⚔️ Anime Battle Arena: Snake · Water · Gun (1v1 vs. The Machine)</h2></summary>
 
 ```text
 ╔══════════════════════════════════════════════════════════════════════════════╗
-║  ⛩️ SHINOBI CYBER ARENA // SNAKE · WATER · GUN        3 ANIME BOSS ROUNDS    ║
+║  ⛩️ SHINOBI CYBER ARENA // SNAKE · WATER · GUN         1 MATCH VS. MACHINE   ║
 ║  🐍 Orochi Snake  ▶ drinks ▶  🌊 Suiton Water  ▶ rusts ▶  🔫 Mecha Railgun   ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
 ```
 
+<p align="center">
+  <a href="https://laganmehra875.github.io/laganmehra875/anime-duel.html" target="_blank"><kbd>⚡ PLAY LIVE 1v1 DUEL VS. RANDOM MACHINE (ANIMATED ANIME ARENA) →</kbd></a>
+</p>
+
 > [!TIP]
-> **How to Play:** Each Anime Rival has **secretly sealed** their move! Pick your technique (`🐍 Snake`, `🌊 Water`, or `🔫 Gun`) inside any round below to clash and see who wins!
+> **Quick In-README Duel (One Match Only):** The Machine has sealed one hidden move below. Pick **once** (`🐍 Snake`, `🌊 Water`, or `🔫 Gun`)—or launch the **Live Animated Arena** above for a randomized Machine clash!
 
 <details>
-  <summary><strong>📜 Click to View: Elemental Jutsu Rules &amp; Power Triangle</strong></summary>
+  <summary><strong>📜 Click to View: Elemental Jutsu Rules</strong></summary>
 
 ```mermaid
 flowchart LR
@@ -207,79 +211,46 @@ flowchart LR
   G -- "pierces & beats" --> S
 ```
 
-| Your Move | Opponent's Move | Battle Result | Lore |
-| :---: | :---: | :---: | :--- |
-| 🐍 **Snake** | 🌊 **Water** | 🏆 **YOU WIN** | Orochi Serpent drinks the tidal wave! |
-| 🌊 **Water** | 🔫 **Gun** | 🏆 **YOU WIN** | Suiton Vortex drowns &amp; short-circuits the Gun! |
-| 🔫 **Gun** | 🐍 **Snake** | 🏆 **YOU WIN** | Plasma Railgun blasts the Serpent mid-strike! |
-| 🔫 **Gun** | 🌊 **Water** | 💀 **OPPONENT WINS** | Water floods your Gun barrel—instant misfire! |
+</details>
+
+<details>
+  <summary><kbd>🐍 Choose Snake (大蛇 · Orochi Fang)</kbd></summary>
+
+```text
+  ⚔️ YOU: 🐍 SNAKE   vs   🤖 MACHINE: 🌊 WATER
+  ╔══════════════════════════════════════════════╗
+  ║                  You win.                    ║
+  ╚══════════════════════════════════════════════╝
+  ✨ Orochi Fang drinks the Machine's Suiton Wave dry!
+```
 
 </details>
 
-<table>
- <tr>
-  <td width="33%" valign="top">
-   <strong>🌊 ROUND 1: Mizukage Kaito</strong><br>
-   <sub><em>"Can your jutsu survive my hidden tidal seal?"</em></sub>
-   <br><br>
-   <details>
-   <summary><kbd>🐍 Choose Snake</kbd></summary>
-   <blockquote>🏆 <strong>YOU WIN! (+300 XP)</strong><br><strong>You:</strong> 🐍 Orochi Fang<br><strong>Kaito:</strong> 🌊 Suiton Water<br><em>Your Serpent drinks Kaito's wave dry!</em></blockquote>
-   </details>
-   <details>
-   <summary><kbd>🌊 Choose Water</kbd></summary>
-   <blockquote>⚔️ <strong>CLASH DRAW! (+100 XP)</strong><br><strong>You:</strong> 🌊 Suiton Water<br><strong>Kaito:</strong> 🌊 Suiton Water<br><em>Twin tsunami waves collide evenly!</em></blockquote>
-   </details>
-   <details>
-   <summary><kbd>🔫 Choose Gun</kbd></summary>
-   <blockquote>💀 <strong>OPPONENT WINS!</strong><br><strong>You:</strong> 🔫 Mecha Railgun<br><strong>Kaito:</strong> 🌊 Suiton Water<br><em>Water floods your Gun &amp; short-circuits it!</em></blockquote>
-   </details>
-  </td>
-  <td width="33%" valign="top">
-   <strong>🐍 ROUND 2: Viper Ronin Ryuu</strong><br>
-   <sub><em>"My cursed blade strikes faster than lightning!"</em></sub>
-   <br><br>
-   <details>
-   <summary><kbd>🐍 Choose Snake</kbd></summary>
-   <blockquote>⚔️ <strong>CLASH DRAW! (+100 XP)</strong><br><strong>You:</strong> 🐍 Orochi Fang<br><strong>Ryuu:</strong> 🐍 Shadow Serpent<br><em>Two serpents lock fangs in stalemate!</em></blockquote>
-   </details>
-   <details>
-   <summary><kbd>🌊 Choose Water</kbd></summary>
-   <blockquote>💀 <strong>OPPONENT WINS!</strong><br><strong>You:</strong> 🌊 Suiton Water<br><strong>Ryuu:</strong> 🐍 Shadow Serpent<br><em>Ryuu's Serpent drinks your Water Surge!</em></blockquote>
-   </details>
-   <details>
-   <summary><kbd>🔫 Choose Gun</kbd></summary>
-   <blockquote>🏆 <strong>YOU WIN! (+300 XP)</strong><br><strong>You:</strong> 🔫 Mecha Railgun<br><strong>Ryuu:</strong> 🐍 Shadow Serpent<br><em>Hyper-beam pierces the Shadow Serpent!</em></blockquote>
-   </details>
-  </td>
-  <td width="33%" valign="top">
-   <strong>🤖 FINAL BOSS: Shogun Zero</strong><br>
-   <sub><em>"Face my ultimate overdrive protocol, challenger!"</em></sub>
-   <br><br>
-   <details>
-   <summary><kbd>🐍 Choose Snake</kbd></summary>
-   <blockquote>💀 <strong>OPPONENT WINS!</strong><br><strong>You:</strong> 🐍 Orochi Fang<br><strong>Zero:</strong> 🔫 Omega Railgun<br><em>Shogun's Railgun blasts your Serpent!</em></blockquote>
-   </details>
-   <details>
-   <summary><kbd>🌊 Choose Water</kbd></summary>
-   <blockquote>🏆 <strong>BOSS DEFEATED! (+500 XP)</strong><br><strong>You:</strong> 🌊 Suiton Water<br><strong>Zero:</strong> 🔫 Omega Railgun<br><em>Tidal Domain floods Shogun Zero's core! 👑</em></blockquote>
-   </details>
-   <details>
-   <summary><kbd>🔫 Choose Gun</kbd></summary>
-   <blockquote>⚔️ <strong>CLASH DRAW! (+100 XP)</strong><br><strong>You:</strong> 🔫 Mecha Railgun<br><strong>Zero:</strong> 🔫 Omega Railgun<br><em>Dual plasma beams cancel out!</em></blockquote>
-   </details>
-  </td>
- </tr>
-</table>
-
 <details>
-  <summary><strong>🏆 Victory Rank Calculator (Click After Finishing All 3 Rounds!)</strong></summary>
+  <summary><kbd>🌊 Choose Water (水遁 · Suiton Wave)</kbd></summary>
 
 ```text
-  ⚔️ SCORE CHECK:
-  • 3 Wins (1100 XP) ──▶ 👑 S-RANK HOKAGE DATA ARCHITECT
-  • 2 Wins  (700 XP) ──▶ ⚡ A-RANK CYBER SHINOBI
-  • 1 Win   (400 XP) ──▶ 🥷 B-RANK CHUNIN ANALYST
+  ⚔️ YOU: 🌊 WATER   vs   🤖 MACHINE: 🌊 WATER
+  ╔══════════════════════════════════════════════╗
+  ║             CLASH DRAW — TIE!                ║
+  ╚══════════════════════════════════════════════╝
+  🌊 Twin tsunami waves collide and cancel out!
+```
+
+</details>
+
+<details>
+  <summary><kbd>🔫 Choose Gun (電磁砲 · Mecha Railgun)</kbd></summary>
+
+```text
+  ⚔️ YOU: 🔫 GUN   vs   🤖 MACHINE: 🌊 WATER
+  ╔══════════════════════════════════════════════╗
+  ║       🤖 MACHINE WINS — 🌊 WATER!            ║
+  ╚══════════════════════════════════════════════╝
+           .·´¯`·.   🌊 SUITON WAVE 🌊   .·´¯`·.
+        ~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~≈~
+      ≈~≈~≈~≈~≈~≈~≈~  🌊🌊🌊🌊🌊  ~≈~≈~≈~≈~≈~≈~≈~≈~≈
+        ~≈~≈~  Water floods & short-circuits Gun!  ~≈~
 ```
 
 </details>
