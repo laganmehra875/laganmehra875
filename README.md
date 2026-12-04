@@ -55,6 +55,7 @@
   <a href="#-projects"><kbd>💼 Projects</kbd></a> ·
   <a href="#github-stats"><kbd>📊 GitHub Stats</kbd></a> ·
   <a href="#featured-projects"><kbd>🚀 Featured Projects</kbd></a> ·
+  <a href="#cyber-arcade"><kbd>🎮 Play Arcade</kbd></a> ·
   <a href="#-get-in-touch"><kbd>📫 Contact</kbd></a>
 </p>
 
@@ -713,6 +714,134 @@ flowchart TB
     <a href="https://github.com/laganmehra875?tab=repositories" target="_blank"><kbd>📂 Browse All 25+ Repositories on GitHub →</kbd></a> ·
     <a href="https://laganmehra875.github.io/laganmehra875/" target="_blank"><kbd>🚀 Launch Interactive Portfolio →</kbd></a>
   </p>
+</details>
+
+
+<!-- ================= CYBER ARCADE (INTERACTIVE GAMES) ================= -->
+
+<a id="cyber-arcade"></a>
+
+<details open>
+  <summary><h2>🎮 Interactive Cyber Arcade (Playable Right Here!)</h2></summary>
+
+```text
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  🕹️ LALIT'S CYBER ARCADE // INTERACTIVE MINI-GAMES      MODE: ZERO-INSTALL  ║
+║  [GAME 01: DATA HEIST ESCAPE RPG]      [GAME 02: NEURAL GRID MINESWEEPER]    ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+```
+
+> [!TIP]
+> **How to Play:** Click any card, sector, or choice directly inside this README—no downloads or JavaScript needed!
+
+<!-- GAME 1: DATA HEIST ESCAPE -->
+<details open>
+  <summary><strong>🕵️ GAME 01: Data Heist — Escape the Neural Vault (3-Stage Puzzle RPG)</strong></summary>
+  <br>
+  <p><em>Mission Briefing: You're trapped inside <strong>Sector-875</strong>. Solve all 3 data challenges in order to unlock the Vault Trophy!</em></p>
+
+<details>
+  <summary><strong>🔓 STAGE 1: Breach the Anomaly Firewall</strong></summary>
+  <p>A corrupt data stream is blocking the main gate. Choose your tool to bypass it:</p>
+
+<details>
+  <summary><kbd>💥 Option A: Brute-Force Root Shell</kbd></summary>
+  <blockquote>🚨 <strong>ALARM TRIGGERED!</strong> Brute-force attempts are blocked by rate limiting. Close this and pick another tool!</blockquote>
+</details>
+
+<details>
+  <summary><kbd>🐍 Option B: Run Python Z-Score Anomaly Scan</kbd></summary>
+  <blockquote>✅ <strong>FIREWALL BREACHED!</strong> Outliers isolated cleanly. Proceed to <strong>STAGE 2</strong> below! ⬇️</blockquote>
+</details>
+
+<details>
+  <summary><kbd>🎲 Option C: Guess Admin Password (123456)</kbd></summary>
+  <blockquote>❌ <strong>ACCESS DENIED!</strong> Security lock engaged. Try a data-driven approach!</blockquote>
+</details>
+</details>
+
+<details>
+  <summary><strong>🗄️ STAGE 2: Crack the SQL Vault Cipher</strong></summary>
+  <p>Compute the exact <code>vault_code</code> from this live table:</p>
+
+| `order_id` | `customer` | `status` | `amount` |
+| :---: | :---: | :---: | :---: |
+| `101` | `Nova` | `DELIVERED` | `180` |
+| `102` | `Orion` | `CANCELLED` | `130` |
+| `103` | `Vega` | `DELIVERED` | `140` |
+
+```sql
+SELECT SUM(amount) AS vault_code
+FROM orders
+WHERE status = 'DELIVERED';
+```
+
+<details>
+  <summary><kbd>🔑 Code 450</kbd></summary>
+  <blockquote>❌ <strong>WRONG KEY!</strong> You included the <code>CANCELLED</code> order (<code>130</code>). Check the <code>WHERE</code> clause!</blockquote>
+</details>
+
+<details>
+  <summary><kbd>⚡ Code 320</kbd></summary>
+  <blockquote>✅ <strong>GATE 2 UNLOCKED!</strong> <code>180 + 140 = 320</code>. Advance to the Final Boss in <strong>STAGE 3</strong>! ⬇️</blockquote>
+</details>
+
+<details>
+  <summary><kbd>🔥 Code 130</kbd></summary>
+  <blockquote>❌ <strong>WRONG KEY!</strong> That's the cancelled order only.</blockquote>
+</details>
+</details>
+
+<details>
+  <summary><strong>🤖 STAGE 3 (FINAL BOSS): Defeat the Imbalanced Dataset</strong></summary>
+  <p>You're building a fraud detector where <strong>99%</strong> of transactions are normal and <strong>1%</strong> are fraud. Which evaluation metric actually protects the vault?</p>
+
+<details>
+  <summary><kbd>🎯 Rely on Raw Accuracy Only</kbd></summary>
+  <blockquote>💀 <strong>TRAPPED BY THE ACCURACY PARADOX!</strong> Predicting "no fraud" for everything still scores 99% accuracy while missing 100% of attacks!</blockquote>
+</details>
+
+<details>
+  <summary><kbd>🧠 Optimize Precision, Recall &amp; F1-Score</kbd></summary>
+
+```text
+  🏆  MISSION ACCOMPLISHED — VAULT UNLOCKED!  🏆
+  ╔══════════════════════════════════════════════╗
+  ║  RANK ACHIEVED: ⚡ CYBER DATA ARCHITECT ⚡    ║
+  ║  SCORE: 1000 / 1000 XP                       ║
+  ╚══════════════════════════════════════════════╝
+```
+
+<blockquote>🎉 <strong>Congratulations!</strong> You solved all 3 stages! Want to test your luck next? Open <strong>GAME 02</strong> below!</blockquote>
+</details>
+</details>
+</details>
+
+<!-- GAME 2: NEURAL GRID MINESWEEPER -->
+<details>
+  <summary><strong>💣 GAME 02: Neural Grid Minesweeper (Find Both 💎 Quantum Cores!)</strong></summary>
+  <br>
+  <p><em>Click any sector tile below to scan it. Find both <strong>💎 Quantum Cores</strong> while avoiding the <strong>💣 Firewall Mines</strong>!</em></p>
+
+<table>
+ <tr>
+  <td align="center" width="33%"><details><summary><kbd>🟦 SECTOR A1</kbd></summary><br>📡 <strong>Signal:</strong><br>1 Core in Row A!</details></td>
+  <td align="center" width="33%"><details><summary><kbd>🟦 SECTOR A2</kbd></summary><br>💣 <strong>MINE!</strong><br><code>-10 HP</code></details></td>
+  <td align="center" width="33%"><details><summary><kbd>🟦 SECTOR A3</kbd></summary><br>💎 <strong>CORE #1 FOUND!</strong><br><code>+500 XP</code></details></td>
+ </tr>
+ <tr>
+  <td align="center" width="33%"><details><summary><kbd>🟦 SECTOR B1</kbd></summary><br>💣 <strong>TRAP!</strong><br>Scan Row C!</details></td>
+  <td align="center" width="33%"><details><summary><kbd>🟦 SECTOR B2</kbd></summary><br>📡 <strong>Signal:</strong><br>0 Cores in Row B</details></td>
+  <td align="center" width="33%"><details><summary><kbd>🟦 SECTOR B3</kbd></summary><br>⚡ <strong>SHIELD!</strong><br><code>+100 XP</code></details></td>
+ </tr>
+ <tr>
+  <td align="center" width="33%"><details><summary><kbd>🟦 SECTOR C1</kbd></summary><br>💎 <strong>CORE #2 FOUND!</strong><br><code>+500 XP 🏆</code></details></td>
+  <td align="center" width="33%"><details><summary><kbd>🟦 SECTOR C2</kbd></summary><br>📡 <strong>Signal:</strong><br>Check Left (C1)!</details></td>
+  <td align="center" width="33%"><details><summary><kbd>🟦 SECTOR C3</kbd></summary><br>💣 <strong>MINE!</strong><br><code>-10 HP</code></details></td>
+ </tr>
+</table>
+</details>
+
 </details>
 
 
