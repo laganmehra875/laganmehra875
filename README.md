@@ -573,53 +573,145 @@ flowchart LR
 
 <details open>
   <summary><h2>🚀 Featured Projects</h2></summary>
-  
-  <br>
-  
-  <p align="center">
-    <a href="https://github.com/laganmehra875/Market-Basket-Analysis-with-Python---eBay">
-      <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=Market-Basket-Analysis-with-Python---eBay&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="130px"/>
-    </a>
-    <a href="https://github.com/laganmehra875/PowerBI-Project---Zomato">
-      <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=PowerBI-Project---Zomato&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="130px"/>
-    </a>
-  </p>
+
+```text
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  ⚡ PROJECT LAB // MISSION CONTROL        MISSIONS: 06      STATUS: ONLINE   ║
+║  ENGINES:  [01: PYTHON & ML]   [02: BI & DAX]   [03: SQL]   [04: FIN-RISK]   ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+```
 
   <p align="center">
-    <a href="https://github.com/laganmehra875/MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart">
-      <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="125px"/>
-    </a>
-    <a href="https://github.com/laganmehra875/Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS">
-      <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="125px"/>
-    </a>
+    <a href="https://github.com/laganmehra875?tab=repositories" target="_blank"><kbd>🛰️ ALL SYSTEMS (25+)</kbd></a> ·
+    <a href="https://github.com/laganmehra875?tab=repositories&language=jupyter+notebook" target="_blank"><kbd>🐍 PYTHON &amp; ML</kbd></a> ·
+    <a href="https://github.com/laganmehra875?tab=repositories&q=Power" target="_blank"><kbd>📊 POWER BI</kbd></a> ·
+    <a href="https://github.com/laganmehra875?tab=repositories&q=SQL" target="_blank"><kbd>🗄️ SQL</kbd></a> ·
+    <a href="https://laganmehra875.github.io/laganmehra875/" target="_blank"><kbd>🌐 LIVE PORTFOLIO</kbd></a>
   </p>
 
-  <p align="center">
-    <a href="https://github.com/laganmehra875/Spotify-excel-data-analysis-dashboard-project">
-      <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=Spotify-excel-data-analysis-dashboard-project&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="125px"/>
-    </a>
-    <a href="https://github.com/laganmehra875/Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-">
-      <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="125px"/>
-    </a>
-  </p>
+  <!-- 2-Column Futuristic Mission Matrix -->
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <strong>🛰️ MISSION // 01 · UNSUPERVISED ML</strong><br><br>
+        <a href="https://github.com/laganmehra875/Market-Basket-Analysis-with-Python---eBay">
+          <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=Market-Basket-Analysis-with-Python---eBay&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="130px"/>
+        </a><br>
+        <kbd>Python</kbd> <kbd>K-Means</kbd> <kbd>EDA</kbd><br>
+        <a href="https://github.com/laganmehra875/Market-Basket-Analysis-with-Python---eBay" target="_blank">⚡ Launch Repo</a> ·
+        <a href="https://github.com/laganmehra875/Market-Basket-Analysis-with-Python---eBay/commits/main" target="_blank">🕒 Commits</a>
+      </td>
+      <td align="center" width="50%">
+        <strong>📊 MISSION // 02 · BI VISUALIZATION</strong><br><br>
+        <a href="https://github.com/laganmehra875/PowerBI-Project---Zomato">
+          <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=PowerBI-Project---Zomato&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="130px"/>
+        </a><br>
+        <kbd>Power BI</kbd> <kbd>DAX</kbd> <kbd>Geo-Insights</kbd><br>
+        <a href="https://github.com/laganmehra875/PowerBI-Project---Zomato" target="_blank">⚡ Launch Repo</a> ·
+        <a href="https://github.com/laganmehra875/PowerBI-Project---Zomato/commits/main" target="_blank">🕒 Commits</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <strong>🗄️ MISSION // 03 · SUPPLY-CHAIN SQL</strong><br><br>
+        <a href="https://github.com/laganmehra875/MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart">
+          <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="125px"/>
+        </a><br>
+        <kbd>MySQL</kbd> <kbd>Logistics</kbd> <kbd>Optimization</kbd><br>
+        <a href="https://github.com/laganmehra875/MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart" target="_blank">⚡ Launch Repo</a> ·
+        <a href="https://github.com/laganmehra875/MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart/commits/main" target="_blank">🕒 Commits</a>
+      </td>
+      <td align="center" width="50%">
+        <strong>🧬 MISSION // 04 · RETENTION &amp; CHURN</strong><br><br>
+        <a href="https://github.com/laganmehra875/Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS">
+          <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="125px"/>
+        </a><br>
+        <kbd>Power BI</kbd> <kbd>Churn ML</kbd> <kbd>Retention</kbd><br>
+        <a href="https://github.com/laganmehra875/Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS" target="_blank">⚡ Launch Repo</a> ·
+        <a href="https://github.com/laganmehra875/Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS/commits/main" target="_blank">🕒 Commits</a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <strong>🎧 MISSION // 05 · STREAMING ANALYTICS</strong><br><br>
+        <a href="https://github.com/laganmehra875/Spotify-excel-data-analysis-dashboard-project">
+          <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=Spotify-excel-data-analysis-dashboard-project&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="125px"/>
+        </a><br>
+        <kbd>Excel</kbd> <kbd>Pivot Tables</kbd> <kbd>Dashboards</kbd><br>
+        <a href="https://github.com/laganmehra875/Spotify-excel-data-analysis-dashboard-project" target="_blank">⚡ Launch Repo</a> ·
+        <a href="https://github.com/laganmehra875/Spotify-excel-data-analysis-dashboard-project/commits/main" target="_blank">🕒 Commits</a>
+      </td>
+      <td align="center" width="50%">
+        <strong>💹 MISSION // 06 · FINANCIAL RISK AI</strong><br><br>
+        <a href="https://github.com/laganmehra875/Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-">
+          <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="125px"/>
+        </a><br>
+        <kbd>Python</kbd> <kbd>Risk Profiling</kbd> <kbd>Anomalies</kbd><br>
+        <a href="https://github.com/laganmehra875/Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-" target="_blank">⚡ Launch Repo</a> ·
+        <a href="https://github.com/laganmehra875/Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-/commits/main" target="_blank">🕒 Commits</a>
+      </td>
+    </tr>
+  </table>
 
+  <!-- Interactive Domain Pods -->
   <details>
-    <summary><strong>🗂️ Click to Filter Projects by Stack &amp; Impact</strong></summary>
+    <summary><strong>🐍 [POD-01] Click to Inspect: Python, ML &amp; Financial Risk Missions</strong></summary>
     <br>
 
-| Domain | Project | Tech Stack | Explore |
+| Mission | Core Focus | Techniques Applied | Launch |
 | :--- | :--- | :--- | :--- |
-| 🐍 **Python / ML** | eBay Market Basket Analysis | `Python` `Apriori` `EDA` | [View Repo →](https://github.com/laganmehra875/Market-Basket-Analysis-with-Python---eBay) |
-| 💹 **Python / Finance** | Goldman Sachs Financial Risk Analysis | `Python` `Pandas` `Statistics` | [View Repo →](https://github.com/laganmehra875/Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-) |
-| 🗄️ **SQL Analytics** | Flipkart Delivery Route Optimization | `MySQL` `Logistics` `KPIs` | [View Repo →](https://github.com/laganmehra875/MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart) |
-| 📊 **Power BI** | Zomato Restaurant Insights | `Power BI` `DAX` `Data Modeling` | [View Repo →](https://github.com/laganmehra875/PowerBI-Project---Zomato) |
-| 📊 **Power BI** | ADIDAS Retail Customer Retention | `Power BI` `Retention` `BI` | [View Repo →](https://github.com/laganmehra875/Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS) |
-| 📑 **Excel Analytics** | Spotify Streaming Data Dashboard | `Excel` `Pivot Tables` `Charts` | [View Repo →](https://github.com/laganmehra875/Spotify-excel-data-analysis-dashboard-project) |
+| **eBay Market Basket** | Shopping patterns, cart abandonment &amp; recommendations | `Python` · `K-Means Clustering` · `EDA` | [Open Notebook →](https://github.com/laganmehra875/Market-Basket-Analysis-with-Python---eBay) |
+| **Goldman Sachs Risk** | Customer profiling, dormant accounts &amp; anomaly detection | `Python` · `Pandas` · `Financial Risk Analytics` | [Open Notebook →](https://github.com/laganmehra875/Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-) |
 
   </details>
 
+  <details>
+    <summary><strong>📊 [POD-02] Click to Inspect: Business Intelligence &amp; Dashboard Missions</strong></summary>
+    <br>
+
+| Mission | Core Focus | Metrics &amp; Tools | Launch |
+| :--- | :--- | :--- | :--- |
+| **Zomato Analytics** | Customer preferences, pricing trends &amp; rating distributions | `Power BI` · `Location Performance` | [Open Dashboard →](https://github.com/laganmehra875/PowerBI-Project---Zomato) |
+| **ADIDAS Retention** | Demographics, loyalty metadata &amp; customer churn insights | `Power BI` · `Segmentation` · `Churn ML` | [Open Dashboard →](https://github.com/laganmehra875/Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS) |
+| **Spotify Streaming** | Data preprocessing, cleaning &amp; multi-dashboard reporting | `Excel` · `Pivot Tables` · `Visual Analytics` | [Open Dashboard →](https://github.com/laganmehra875/Spotify-excel-data-analysis-dashboard-project) |
+
+  </details>
+
+  <details>
+    <summary><strong>🗄️ [POD-03] Click to Inspect: Supply-Chain SQL Pipeline Mission</strong></summary>
+    <br>
+
+| Mission | Pipeline Scope | Capabilities | Launch |
+| :--- | :--- | :--- | :--- |
+| **Flipkart Logistics** | `Orders` → `Warehouses` → `Delivery Agents` → `Routes` → `Shipment Tracking` | `MySQL` · `Data Cleaning` · `Route Optimization` | [Open SQL Repo →](https://github.com/laganmehra875/MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart) |
+
+  </details>
+
+  <details>
+    <summary><strong>🧠 [TOPOLOGY] Click to Expand: Project Neural Architecture Map</strong></summary>
+
+```mermaid
+flowchart TB
+  CORE["⚡ Lalit's Data Intelligence Lab"]
+  CORE --> ML["🐍 Python & ML Engine"]
+  CORE --> BI["📊 BI & Visualization Core"]
+  CORE --> SQL["🗄️ SQL Pipeline Engine"]
+
+  ML --> M1["Mission 01: eBay Market Basket (K-Means)"]
+  ML --> M6["Mission 06: Goldman Sachs Risk & Anomalies"]
+  BI --> M2["Mission 02: Zomato Power BI Insights"]
+  BI --> M4["Mission 04: ADIDAS Retention & Churn"]
+  BI --> M5["Mission 05: Spotify Excel Dashboards"]
+  SQL --> M3["Mission 03: Flipkart Delivery Route SQL"]
+```
+
+  </details>
+
+  <br>
+
   <p align="center">
-    <a href="https://github.com/laganmehra875?tab=repositories" target="_blank"><kbd>📂 Browse All 25+ Repositories on GitHub →</kbd></a>
+    <a href="https://github.com/laganmehra875?tab=repositories" target="_blank"><kbd>📂 Browse All 25+ Repositories on GitHub →</kbd></a> ·
+    <a href="https://laganmehra875.github.io/laganmehra875/" target="_blank"><kbd>🚀 Launch Interactive Portfolio →</kbd></a>
   </p>
 </details>
 
