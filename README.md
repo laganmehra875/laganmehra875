@@ -45,11 +45,23 @@
   <img src="assets/gradient-line.png" width="100%" height="6px" />
 </p>
 
-### Portfolio Link
- Available at your primary URL https:
- ```bash
-    https://laganmehra875.github.io/laganmehra875/
-   ```
+<!-- ================= QUICK NAVIGATION & PORTFOLIO ================= -->
+
+<div align="center">
+
+<p>
+  <a href="#-about-me"><kbd>🚀 About Me</kbd></a> ·
+  <a href="#-core-skills"><kbd>🧠 Core Skills</kbd></a> ·
+  <a href="#-projects"><kbd>💼 Projects</kbd></a> ·
+  <a href="#github-stats"><kbd>📊 GitHub Stats</kbd></a> ·
+  <a href="#featured-projects"><kbd>🚀 Featured Projects</kbd></a> ·
+  <a href="#-get-in-touch"><kbd>📫 Contact</kbd></a>
+</p>
+
+</div>
+
+> [!TIP]
+> **🌐 Live Interactive Portfolio:** [**laganmehra875.github.io/laganmehra875**](https://laganmehra875.github.io/laganmehra875/) — Explore projects, visual dashboards, and resume in an interactive web experience.
 
 
 <!-- ================= ABOUT ME ================= -->
@@ -62,16 +74,24 @@
 
 ## 🚀 About Me
 
-👋 Hey! I'm Lalit Mehra, a B.Com graduate with completed training in Data Science & Analytics, having hands-on experience in Python, SQL, Machine Learning, and Data Visualization.
+👋 Hey! I'm **Lalit Mehra**, a **B.Com graduate** with completed training in **Data Science & Analytics**, turning raw datasets into clear business decisions using **Python, SQL, Machine Learning, and BI Dashboards**.
 
-- 🎓 Education: **Bachelor of Commerce (B.Com)**
-- 📊 Completed **Data Science & Analytics**
-- 💻 Strong in **Python, SQL, Pandas, NumPy**
-- 🧠 Experience with **EDA, Visualization & ML models**
-- 😄 *Pronouns:* **He/Him**
-- ⚡ Motto: **Learn. Apply. Deliver. 🚀**
-- 📧 Email: **Laganmehra875@gmail.com**
-- ⁠⚡ *Fun fact:* **I enjoy solving real-world problems using data 📊**
+| Attribute | Details |
+| :--- | :--- |
+| 🎓 **Education** | Bachelor of Commerce (`B.Com`) · Data Science & Analytics |
+| 💻 **Core Focus** | `Python` · `SQL` · `Pandas` · `NumPy` · `Scikit-Learn` |
+| 📊 **Specialties** | Exploratory Data Analysis (EDA), Visualization & ML Modeling |
+| ⚡ **Motto** | **Learn. Apply. Deliver.** 🚀 |
+| 📧 **Contact** | [Laganmehra875@gmail.com](mailto:Laganmehra875@gmail.com) |
+| 😄 **Pronouns & Fun Fact** | `He/Him` — *I enjoy solving real-world problems using data 📊* |
+
+<details>
+  <summary><strong>⚡ Click to Read: My Data Philosophy &amp; Background</strong></summary>
+  <br>
+  <blockquote>
+    Combining a commerce and financial foundation with modern data science lets me bridge <strong>business questions</strong> and <strong>analytical rigor</strong>—from cleaning messy real-world datasets and writing optimized SQL queries to building predictive models and executive-ready Power BI &amp; Tableau dashboards.
+  </blockquote>
+</details>
 
 
 <p align="center">
@@ -81,19 +101,22 @@
 
 ## 🧠 Core Skills
 
-- Data Cleaning & Preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Visualization (Matplotlib, Seaborn)
-- SQL Queries & Database Analysis
-- Machine Learning (scikit-learn)
-- Jupyter Notebook based analysis
+<details open>
+  <summary><strong>📌 Interactive Skill Matrix (Click to collapse/expand)</strong></summary>
+
+| Pillar | Capabilities &amp; Workflow |
+| :--- | :--- |
+| 🧹 **Data Wrangling &amp; EDA** | Data Cleaning, Missing-Value Imputation, Outlier Detection, Feature Engineering |
+| 📈 **Data Visualization &amp; BI** | Matplotlib, Seaborn, Power BI, Tableau, Excel Dashboards |
+| 🗄️ **SQL &amp; Databases** | Complex Joins, CTEs, Window Functions, Aggregations, MySQL &amp; PostgreSQL |
+| 🤖 **Machine Learning** | Regression, Classification, Market Basket Analysis, Scikit-Learn, Jupyter Notebooks |
+
+</details>
 
 <h3>🎯 Vision</h3>
-<p>
-  To become a <strong>Data Scientist</strong>, mastering 
-  <strong>Data Analysis, Machine Learning, SQL, and Business Intelligence</strong> 
-  to build data-driven solutions.
-</p>
+
+> [!NOTE]
+> To become a **Data Scientist**, mastering **Data Analysis, Machine Learning, SQL, and Business Intelligence** to build scalable, data-driven solutions.
 
 <br>
 
@@ -130,19 +153,54 @@
 
 ## 💼 Projects
 
-📌 My work includes:
-- Sales & Business Data Analysis
-- Customer & Market Analysis
-- Dashboard-style Visualizations
-- Python & SQL case studies
-- Machine Learning mini-projects
+📌 **Explore my work across analytics, BI, and machine learning:**
+
+| Focus Area | What I Build | Featured Example |
+| :--- | :--- | :--- |
+| 🛒 **Customer &amp; Market Analytics** | Association rules, segmentation &amp; retention insights | [eBay Market Basket Analysis →](https://github.com/laganmehra875/Market-Basket-Analysis-with-Python---eBay) |
+| 📊 **Dashboard-Style Visualizations** | Interactive KPIs &amp; executive reporting | [Zomato Power BI →](https://github.com/laganmehra875/PowerBI-Project---Zomato) · [ADIDAS Retention →](https://github.com/laganmehra875/Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS) |
+| 🗄️ **SQL Case Studies** | Route optimization &amp; operational efficiency queries | [Flipkart Delivery Route SQL →](https://github.com/laganmehra875/MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart) |
+| 💹 **Financial &amp; Media Analytics** | Risk modeling &amp; trend exploration | [Goldman Sachs Risk Analysis →](https://github.com/laganmehra875/Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-) · [Spotify Excel →](https://github.com/laganmehra875/Spotify-excel-data-analysis-dashboard-project) |
+
+<details>
+  <summary><strong>🧭 Click to View: End-to-End Analytics Workflow</strong></summary>
+
+```mermaid
+flowchart LR
+  A["1. Business Question"] --> B["2. Data Cleaning & SQL"]
+  B --> C["3. Exploratory Analysis"]
+  C --> D["4. ML Modeling / BI"]
+  D --> E["5. Actionable Insights"]
+```
+
+</details>
   
 <p align="center">
   <img src="assets/gradient-line.png" width="100%" height="6px" />
 </p>
 
 ## 💬 Ask me about:
- Machine Learning, Deep Learning, Data Analysis, Python, SQL, Statistics, and AI Model Deployment.
+
+<p>
+  <kbd>Machine Learning</kbd>
+  <kbd>Deep Learning</kbd>
+  <kbd>Data Analysis</kbd>
+  <kbd>Python</kbd>
+  <kbd>SQL</kbd>
+  <kbd>Statistics</kbd>
+  <kbd>Power BI &amp; Tableau</kbd>
+  <kbd>AI Model Deployment</kbd>
+</p>
+
+<details>
+  <summary><strong>💡 Click for Conversation Starters &amp; Collaboration Topics</strong></summary>
+  <br>
+  <ul>
+    <li>📊 Designing KPI dashboards in <strong>Power BI</strong>, <strong>Tableau</strong>, or <strong>Excel</strong></li>
+    <li>🐍 End-to-end <strong>EDA &amp; ML</strong> pipelines in Python (<code>Pandas</code>, <code>NumPy</code>, <code>Scikit-Learn</code>)</li>
+    <li>🗄️ Writing analytical <strong>SQL</strong> queries for logistics, e-commerce, and retail datasets</li>
+  </ul>
+</details>
 
 <p align="center">
   <img src="assets/gradient-line.png" width="100%" height="6px" />
@@ -152,18 +210,18 @@
 
 ## 📫 Get in Touch
 
+<p><em>Click any icon below to reach me directly:</em></p>
 
-
-<a href="https://www.linkedin.com/in/lalit-mehra-306191422/" target="_blank">
+<a href="https://www.linkedin.com/in/lalit-mehra-306191422/" target="_blank" title="Connect on LinkedIn">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" />
 </a>
 
 <!-- Github -->
-<a href="https://github.com/" target="_blank">
+<a href="https://github.com/laganmehra875" target="_blank" title="GitHub Profile">
   <img src="https://github.com/laganmehra875/laganmehra875/blob/main/github-svgrepo-com.svg" width="40" height="40"/>
 </a>
 
-<a href="mailto:Laganmehra875@gmail.com">
+<a href="mailto:Laganmehra875@gmail.com" title="Send Email">
   <img 
     src="https://github.com/laganmehra875/laganmehra875/blob/main/google-gmail-svgrepo-com.svg" 
     width="40" 
@@ -172,7 +230,7 @@
   />
 </a>
 
-<a href="https://www.kaggle.com/" target="_blank">
+<a href="https://www.kaggle.com/" target="_blank" title="Kaggle">
   <img src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Kaggle_logo.png" width="80"/>
 </a>
 
@@ -185,7 +243,7 @@
 
 ## 🔗 Let's Connect!
 
-<a href="https://twitter.com/lalitmehra8055" target="_blank">
+<a href="https://twitter.com/lalitmehra8055" target="_blank" title="Twitter / X">
   <img 
     src="https://github.com/laganmehra875/laganmehra875/blob/main/twitter-color-svgrepo-com.svg" 
     width="40" 
@@ -194,11 +252,11 @@
   />
 </a>
 
-<a href="https://www.linkedin.com/in/lalit-mehra-306191422/" target="_blank">
+<a href="https://www.linkedin.com/in/lalit-mehra-306191422/" target="_blank" title="LinkedIn">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" />
 </a>
 
-<a href="https://instagram.com/lalit_mehra_492" target="_blank">
+<a href="https://instagram.com/lalit_mehra_492" target="_blank" title="Instagram">
   <img 
     src="https://github.com/laganmehra875/laganmehra875/blob/main/instagram-1-svgrepo-com.svg" 
      width="40" 
@@ -398,6 +456,7 @@
 
 <!-- ================= GitHub Stats ================= -->
 
+<a id="github-stats"></a>
 
 <details open>
   <summary><h2>📊 GitHub Stats (Lifetime)</h2></summary>
@@ -510,6 +569,8 @@
 
 <!-- ================= FEATURED PROJECTS ================= -->
 
+<a id="featured-projects"></a>
+
 <details open>
   <summary><h2>🚀 Featured Projects</h2></summary>
   
@@ -541,6 +602,25 @@
       <img src="https://gh-readme-stats.vercel.app/api/pin/?username=laganmehra875&repo=Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-&theme=tokyonight&bg_color=0d1117&title_color=34a89d&text_color=70a5fd&icon_color=bf91f3" width="350px" height="125px"/>
     </a>
   </p>
+
+  <details>
+    <summary><strong>🗂️ Click to Filter Projects by Stack &amp; Impact</strong></summary>
+    <br>
+
+| Domain | Project | Tech Stack | Explore |
+| :--- | :--- | :--- | :--- |
+| 🐍 **Python / ML** | eBay Market Basket Analysis | `Python` `Apriori` `EDA` | [View Repo →](https://github.com/laganmehra875/Market-Basket-Analysis-with-Python---eBay) |
+| 💹 **Python / Finance** | Goldman Sachs Financial Risk Analysis | `Python` `Pandas` `Statistics` | [View Repo →](https://github.com/laganmehra875/Financial-Risk-Analysis-with-Python-Goldman-Sachs-Financial-Analysis-Dataset-) |
+| 🗄️ **SQL Analytics** | Flipkart Delivery Route Optimization | `MySQL` `Logistics` `KPIs` | [View Repo →](https://github.com/laganmehra875/MY-SQL-Project---Logestics-optimization-for-Delivery-Route---Flipkart) |
+| 📊 **Power BI** | Zomato Restaurant Insights | `Power BI` `DAX` `Data Modeling` | [View Repo →](https://github.com/laganmehra875/PowerBI-Project---Zomato) |
+| 📊 **Power BI** | ADIDAS Retail Customer Retention | `Power BI` `Retention` `BI` | [View Repo →](https://github.com/laganmehra875/Power-BI-Project-Retail-Customer-Retention-Analytics--ADIDAS) |
+| 📑 **Excel Analytics** | Spotify Streaming Data Dashboard | `Excel` `Pivot Tables` `Charts` | [View Repo →](https://github.com/laganmehra875/Spotify-excel-data-analysis-dashboard-project) |
+
+  </details>
+
+  <p align="center">
+    <a href="https://github.com/laganmehra875?tab=repositories" target="_blank"><kbd>📂 Browse All 25+ Repositories on GitHub →</kbd></a>
+  </p>
 </details>
 
 
@@ -561,8 +641,10 @@
 
 ## 🎓 Education
 
-- 🎓 **Bachelor of Commerce (B.Com)**
-- 📊 **Completed Data Science & Analytics**
+| Credential | Focus |
+| :--- | :--- |
+| 🎓 **Bachelor of Commerce (B.Com)** | Business, Finance &amp; Quantitative Foundations |
+| 📊 **Data Science &amp; Analytics** | Python, SQL, EDA, Machine Learning &amp; Business Intelligence |
   
 <p align="center">
   <img src="assets/gradient-line.png" width="100%" height="6px" />
@@ -572,12 +654,17 @@
 
 ## 🤝 Let’s Connect!
 
-💡 Open to opportunities in:
-- Data Analyst roles
-- Junior Data Scientist roles
-- Business Analytics
+> [!IMPORTANT]
+> 💡 **Open to Opportunities In:** `Data Analyst` · `Junior Data Scientist` · `Business Analytics`
 
 🚀 *Ready to contribute with data-driven solutions.*
+
+<p align="center">
+  <a href="mailto:Laganmehra875@gmail.com"><kbd>📧 Email Me</kbd></a> ·
+  <a href="https://www.linkedin.com/in/lalit-mehra-306191422/" target="_blank"><kbd>💼 LinkedIn</kbd></a> ·
+  <a href="https://laganmehra875.github.io/laganmehra875/" target="_blank"><kbd>🌐 Portfolio</kbd></a> ·
+  <a href="#top"><kbd>⬆️ Back to Top</kbd></a>
+</p>
 
 
 
